@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GST CALCULATOR</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <header class="head-container">
+        <div class="left">GST CALCULATOR</div>
+        <div class="right">
+           
+        </div>
+    </header>
+    <main class="container">
+        <h2 class="head">GST CALCULATOR</h2>
+        <form action="" class="form">
+            <label for="amt" class="amount">Amount</label>
+            <input type="text" id="amt" placeholder="Enter Amount">
+            <select name="gst" id="select">
+                <option value="5">5%</option>
+                <option value="12">12%</option>
+                <option value="18">18%</option>
+                <option value="28">28%</option>
+            </select>
+
+            <select name="type" id="type">
+                <option value="Exclusive">Exclusive</option>
+                <option value="Exclusive">Inclusive</option>
+            </select>
+            <br>
+
+            <input type="text" id="display">
+            <br>
+            <div class="btn"><button id="button" onclick="btnclick()">CALCULATE</button></div>
+    
+        </form>
+
+    </main>
+    <footer class="foot-container">
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
